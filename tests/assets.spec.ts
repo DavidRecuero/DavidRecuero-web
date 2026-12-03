@@ -36,3 +36,13 @@ test.describe('Static assets', () => {
     });
   }
 });
+
+test.describe('app-ads.txt', () => {
+  // AdMob crawls it at the root of the developer website listed in Google Play
+  test('should authorize AdMob to sell the Pipe Mess ads', async ({ request }) => {
+    const response = await request.get('/app-ads.txt');
+    expect(response.status()).toBe(200);
+    expect(response.headers()['content-type']).toContain('text/plain');
+    expect(await response.text()).toContain('google.com, pub-2499165505571092, DIRECT, f08c47fec0942fa0');
+  });
+});
