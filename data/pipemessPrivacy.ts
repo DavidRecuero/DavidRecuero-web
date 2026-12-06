@@ -13,7 +13,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
     lang: 'en',
     languageName: 'English',
     title: 'Pipe Mess – Privacy Policy',
-    lastUpdated: 'Last updated: 3 December 2026',
+    lastUpdated: 'Last updated: 5 December 2026',
     intro: [
       'This privacy policy explains what personal data the mobile game Pipe Mess (the "Game") processes, why, and what rights you have. The Game is developed by David Recuero, who is the data controller.',
       `If you have any question about this policy or your data, write to ${PRIVACY_CONTACT_EMAIL}.`,
@@ -53,7 +53,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
       {
         heading: '5. What the analytics collect',
         bullets: [
-          'A random identifier created by the analytics tool on your device. It is not your name, your email, your game account or the advertising ID.',
+          'Identifiers of the device: a random identifier created by the analytics tool and, when Android provides them, the advertising ID and the app set ID (they are not your name, your email or your game account). If you opt out of personalised ads in the settings of your device, Android does not provide the advertising ID.',
           'Basic technical data of the device and the app, such as the device model, the Android version, the connection type, the app version and your approximate country, worked out from your IP address.',
           'When you open and close the Game and how long you play.',
           'What happens in the game: levels started, won, lost or abandoned; coins earned and spent; boosters used; lives bought; purchases in the shop (and, for real-money purchases, the price and the Google Play receipt, to count the Game’s revenue); and ads shown.',
@@ -89,7 +89,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
       {
         heading: '9. What the Game does not do',
         bullets: [
-          'It does not use the advertising ID for anything other than the ads described in section 6.',
+          'It only uses the advertising ID for the ads described in section 6 and, if you allow analytics, for the analytics described in section 5.',
           'It does not use analytics without your permission. Apart from personalised ads, if you allow them in Google’s consent form, it does not track you across other apps or websites.',
           'It does not access your location, contacts, photos, camera, microphone or other apps.',
           'It does not sell your personal data. It only shares it with the service providers described in this policy and with Google for the ads, as described in section 6.',
@@ -148,7 +148,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
     lang: 'es',
     languageName: 'Español',
     title: 'Pipe Mess – Política de privacidad',
-    lastUpdated: 'Última actualización: 3 de diciembre de 2026',
+    lastUpdated: 'Última actualización: 5 de diciembre de 2026',
     intro: [
       'Esta política de privacidad explica qué datos personales trata el juego para móviles Pipe Mess (el «Juego»), con qué finalidad y qué derechos tienes. El Juego lo desarrolla David Recuero, que es el responsable del tratamiento.',
       `Si tienes cualquier pregunta sobre esta política o sobre tus datos, escribe a ${PRIVACY_CONTACT_EMAIL}.`,
@@ -188,7 +188,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
       {
         heading: '5. Qué recogen las analíticas',
         bullets: [
-          'Un identificador aleatorio que crea la herramienta de analíticas en tu dispositivo. No es tu nombre, tu email, tu cuenta de juego ni el ID de publicidad.',
+          'Identificadores del dispositivo: un identificador aleatorio que crea la herramienta de analíticas y, cuando Android los proporciona, el ID de publicidad y el ID de conjunto de apps (no son tu nombre, tu email ni tu cuenta de juego). Si desactivas los anuncios personalizados en los ajustes de tu dispositivo, Android no proporciona el ID de publicidad.',
           'Datos técnicos básicos del dispositivo y de la app, como el modelo de dispositivo, la versión de Android, el tipo de conexión, la versión de la app y tu país aproximado, calculado a partir de tu dirección IP.',
           'Cuándo abres y cierras el Juego y cuánto tiempo juegas.',
           'Lo que pasa en la partida: niveles empezados, ganados, perdidos o abandonados; monedas ganadas y gastadas; potenciadores usados; vidas compradas; compras en la tienda (y, en las compras con dinero real, el precio y el recibo de Google Play, para contabilizar los ingresos del Juego); y anuncios mostrados.',
@@ -224,7 +224,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
       {
         heading: '9. Lo que el Juego no hace',
         bullets: [
-          'No usa el ID de publicidad para nada más que los anuncios descritos en la sección 6.',
+          'Solo usa el ID de publicidad para los anuncios descritos en la sección 6 y, si permites las analíticas, para las analíticas descritas en la sección 5.',
           'No usa analíticas sin tu permiso. Aparte de los anuncios personalizados, si los permites en el formulario de consentimiento de Google, no te sigue a través de otras apps o webs.',
           'No accede a tu ubicación, contactos, fotos, cámara, micrófono ni a otras apps.',
           'No vende tus datos personales. Solo los comparte con los proveedores de servicios descritos en esta política y con Google para los anuncios, como se explica en la sección 6.',
@@ -283,7 +283,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
     lang: 'ca',
     languageName: 'Català',
     title: 'Pipe Mess – Política de privacitat',
-    lastUpdated: 'Darrera actualització: 3 de desembre de 2026',
+    lastUpdated: 'Darrera actualització: 5 de desembre de 2026',
     intro: [
       'Aquesta política de privacitat explica quines dades personals tracta el joc per a mòbils Pipe Mess (el «Joc»), amb quina finalitat i quins drets tens. El Joc el desenvolupa David Recuero, que és el responsable del tractament.',
       `Si tens qualsevol pregunta sobre aquesta política o sobre les teves dades, escriu a ${PRIVACY_CONTACT_EMAIL}.`,
@@ -323,7 +323,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
       {
         heading: '5. Què recullen les analítiques',
         bullets: [
-          'Un identificador aleatori que crea l’eina d’analítiques al teu dispositiu. No és el teu nom, el teu correu electrònic, el teu compte de joc ni l’ID de publicitat.',
+          'Identificadors del dispositiu: un identificador aleatori que crea l’eina d’analítiques i, quan Android els proporciona, l’ID de publicitat i l’ID de conjunt d’apps (no són el teu nom, el teu correu electrònic ni el teu compte de joc). Si desactives els anuncis personalitzats a la configuració del teu dispositiu, Android no proporciona l’ID de publicitat.',
           'Dades tècniques bàsiques del dispositiu i de l’app, com el model de dispositiu, la versió d’Android, el tipus de connexió, la versió de l’app i el teu país aproximat, calculat a partir de la teva adreça IP.',
           'Quan obres i tanques el Joc i quant de temps hi jugues.',
           'El que passa a la partida: nivells començats, guanyats, perduts o abandonats; monedes guanyades i gastades; potenciadors utilitzats; vides comprades; compres a la botiga (i, en les compres amb diners reals, el preu i el rebut de Google Play, per comptabilitzar els ingressos del Joc); i anuncis mostrats.',
@@ -359,7 +359,7 @@ export const privacyPolicies: PrivacyPolicy[] = [
       {
         heading: '9. El que el Joc no fa',
         bullets: [
-          'No fa servir l’ID de publicitat per a res més que els anuncis descrits a la secció 6.',
+          'Només fa servir l’ID de publicitat per als anuncis descrits a la secció 6 i, si permets les analítiques, per a les analítiques descrites a la secció 5.',
           'No fa servir analítiques sense el teu permís. A part dels anuncis personalitzats, si els permets al formulari de consentiment de Google, no et segueix a través d’altres apps o webs.',
           'No accedeix a la teva ubicació, contactes, fotos, càmera, micròfon ni a altres apps.',
           'No ven les teves dades personals. Només les comparteix amb els proveïdors de serveis descrits en aquesta política i amb Google per als anuncis, com s’explica a la secció 6.',
