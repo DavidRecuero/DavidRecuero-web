@@ -8,6 +8,22 @@ export const portfolioSections: { id: SectionId; label: string }[] = [
 export const projects: Project[] = [
   // "MY CODE"
   {
+    id: 'pipe-mess',
+    title: 'Pipe Mess',
+    role: 'Android/Unity Developer',
+    description: "Match-3 tray puzzle for Android, built solo in Unity as my Master's final project. Published on Google Play with cloud saves, remote config, ads, IAP, analytics and 100+ automated test files.",
+    technologies: ['C#', 'Unity', 'AdMob', 'Unity IAP', 'GameAnalytics'],
+    imageSrc: '/images/WDYRA.webp',
+    videoSrcWebm: '/videos/WDYRA.webm',
+    videoSrcMp4: '/videos/WDYRA.mp4',
+    category: 'my-code',
+    url: ['https://play.google.com/store/apps/details?id=com.davidrecuero.mastersproject',
+      'https://github.com/DavidRecuero/master-project'],
+    platformUrl: ['android',
+      'github'],
+    platforms: ['android'],
+  },
+  {
     id: 'portfolio-web',
     title: 'Portfolio Web',
     role: 'Full-Stack Developer',
