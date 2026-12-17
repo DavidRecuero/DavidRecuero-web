@@ -78,7 +78,7 @@ export default function Hero() {
             className="absolute inset-0 w-full h-full object-cover pointer-events-none opacity-90"
           >
             {/* First tries with webm */}
-            <source src={currentVideo.webm} type="video/webm" />
+            <source src={currentVideo.webm} type='video/webm; codecs="vp9"' />
 
             {/* Then mp4 */}
             <source src={currentVideo.mp4} type="video/mp4" />

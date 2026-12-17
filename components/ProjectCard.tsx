@@ -59,7 +59,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         >
           {/* If we have a WebM video source */}
           {project.videoSrcWebm && (
-            <source src={project.videoSrcWebm} type="video/webm" />
+            <source src={project.videoSrcWebm} type='video/webm; codecs="vp9"' />
           )}
           {/* If we have only an MP4 video source */}
           <source src={project.videoSrcMp4} type="video/mp4" />
