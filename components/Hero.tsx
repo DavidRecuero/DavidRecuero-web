@@ -33,7 +33,7 @@ export default function Hero() {
     startIndex === null ? null : heroData.showreelVideos[(startIndex + playedCount) % videoCount];
 
   return (
-    <section data-testid="hero-section" className="mb-24 flex flex-col xl:flex-row xl:items-stretch gap-12">
+    <section data-testid="hero-section" className="mb-24 flex flex-col xl:flex-row xl:items-center gap-12">
 
       {/* Text Content */}
       <div className="flex-1 flex flex-col justify-center pb-4 items-center sm:items-start text-center sm:text-left">
@@ -67,7 +67,7 @@ export default function Hero() {
       </div>
 
       {/* Showreel*/}
-      <div className="w-full xl:w-1/2 aspect-video xl:aspect-auto relative rounded-2xl overflow-hidden shadow-lg bg-black/5">
+      <div className="w-full xl:flex-1 aspect-video relative rounded-2xl overflow-hidden shadow-lg bg-black/5">
         {currentVideo && (
           <video
             key={playedCount}
